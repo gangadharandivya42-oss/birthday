@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ✨</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+background:linear-gradient(-45deg,#ff8fb1,#ffc7d9,#ffe5ec,#ffd6a5);
+background-size:400% 400%;
+animation:bg 8s ease infinite;
+padding:15px;
+}
+@keyframes bg{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+.card{
+background:rgba(255,255,255,.95);
+padding:20px;
+border-radius:30px;
+width:100%;
+max-width:350px;
+max-height:90vh;
+overflow-y:auto;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+animation:pop 1s;
+}
+@keyframes pop{
+from{opacity:0;transform:scale(.6)}
+to{opacity:1;transform:scale(1)}
+}
+img{
+width:45vw;
+max-width:180px;
+height:45vw;
+max-height:180px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #ff6b9e;
+margin-bottom:15px;
+}
+h1{color:#ff4081}
+p{
+margin-top:15px;
+color:#555;
+line-height:1.8;
+}
+50%{transform:translateY(-8px)}
+100%{transform:translateY(0)}
+}
+button{
+padding:12px 22px;
+border:none;
+border-radius:30px;
+background:#ff4081;
+color:white;
+margin-top:20px;
+font-size:15px;
+}
+#msg{
+display:none;
+margin-top:18px;
+color:#ff4081;
+font-weight:bold;
+}
+.heart{
+position:absolute;
+font-size:22px;
+animation:float linear infinite;
+}
+@keyframes float{
+from{transform:translateY(100vh);opacity:0}
+to{transform:translateY(-100px);opacity:1}
+}
+@media(max-width:480px){
+h1{font-size:24px;}
+p{font-size:14px;line-height:1.8;}
+button{width:100%;font-size:14px;}
+body{padding:10px;}
+}
+</style>
+</head>
+<body>
+<div class="card">
+<img src="rithu.jpg">
+<h1>Happiest Burdayyy Sweety 🎂✨</h1>
+<p>
+Innaiku un special day 🎂✨<br><br>
+Un life la neraya happiness, peace, laughter and beautiful moments varanum 🌸💖<br><br>
+Nee eppovum smile pannitu happy ah irundha athuve enaku pothum ✨<br><br>
+En life la na love panna first ponnu nee tha... and ena first time azha vecha orey ponnu nee tha 🥹<br><br>
+Unkuda en feelings and life share panalam nu nenachen... but athu nadakala.. 💫<br><br>
+nee sonna la ' you deserve better person than me ' but...There is no better person than you <<3..🤍<br><br>
+you are my first love and its going to be my last love <br><br>Unkuda pesama irundhalum, oru naal kuda unna pathi nenaikaame irundhadhe illa 🌸
+</p>
+<button onclick="openGift()">Open Surprise 🎁</button>
+<div id="msg">
+whenever you feel low always remember there is a person who always thinks about you... once again HBD crush 🌸✨
+</div>
+</div>
+<script>
+function openGift(){
+document.getElementById('msg').style.display='block';
+}
+
+
+
+for(let j=0;j<25;j++){
+let h=document.createElement('div');
+h.innerHTML='❤️';
+h.className='heart';
+h.style.left=Math.random()*100+'vw';
+h.style.animationDuration=(Math.random()*4+3)+'s';
+document.body.appendChild(h);
+}
+</script>
+</body>
+</html>
